@@ -124,7 +124,7 @@ File produksi filmnya — naskah 628 adegan, script Blender, audio, dan paket la
 - [x] Bedah naskah Tahap 1: tokoh, lokasi, usulan 28 paket, hal ambigu (12 Des 2026)
 - [x] Gambar referensi awal: kamar malam hujan, Arga di jendela, kamar pagi, ruang wawancara, jalan depan rumah, laptop lamaran
 - [x] Keputusan pemilik: narator terpisah, Arga sesuai konsep hoodie (12 Des 2026)
-- [ ] Konfirmasi durasi ~80 menit sesudah perhitungan pembagian
+- [x] Konfirmasi durasi: film utuh ±80 menit, 28 paket (keputusan pemilik 12 Des 2026)
 - [x] Keputusan: Arga satu-satunya karakter; tokoh lain suara/layar/latar (12 Des 2026)
 - [ ] Uji dengar dan kunci suara tiap tokoh (edge-tts ArdiNeural/GadisNeural)
 - [ ] Pustaka bersama: karakter berartikulasi, lokasi utama, contoh warna disetujui

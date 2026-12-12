@@ -52,3 +52,10 @@ Dihitung 12 Des 2026 dari naskah 628 adegan, sebelum keputusan durasi pemilik.
 
 ## Pilihan durasi
 Durasi tidak bisa dipangkas tanpa memotong cerita atau mempercepat suara yang sudah dikunci — dua-duanya dilarang aturan produksi. Pilihannya: (a) film utuh ±80 menit 28 paket; (b) film utuh yang sama, diunggah YouTube per bagian; (c) tunda sebagian paket, produksi bertahap sampai selesai. Isi dan urutan tidak berubah di semua pilihan.
+
+## Keputusan pemilik (12 Des 2026)
+Pilihan (a): film utuh ±80 menit, 28 paket. Render diusahakan tidak lama dan tidak berat tanpa memotong cerita:
+- Uji A/B frame yang sama di laptop sebelum produksi: Eevee 8 vs 4 samples, 1920×1080 vs 1600×900 upscale, SSR on/off. Dipilih dari bukti gambar + detik/frame, bukan tebakan.
+- Anggaran segitiga rendah, material transparan seminimal mungkin, partikel hujan dibatasi ±430 tetes hidup, latar sederhana, tekstur prosedural ringan.
+- Opsi 24 fps memangkas frame 20% (144.870 → 115.896) dan render ±80–101 jam → ±64–81 jam; hanya bila pemilik menyetujui perubahan dari 30 fps.
+- Antre satu-satu tetap: render bersamaan terukur 41% lebih lambat.
