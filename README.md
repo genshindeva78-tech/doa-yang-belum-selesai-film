@@ -2,6 +2,12 @@
 
 Film drama manusia animasi 3D low-poly sinematik (Blender) — *Perjalanan Menemukan Arah di Tengah Ketidakpastian*.
 
+![Kamar Arga pada malam hujan — tempat cerita dimulai, doa yang belum selesai](docs/img/kamar-arga-malam-hujan.svg)
+
+![Arga di jendela hujan — gambar kunci film](docs/img/arga-jendela-hujan.svg)
+
+*Gambar di repo ini adalah **ILLUSTRATIVE VISUALIZATION** untuk film fiksi, bukan foto asli, bukan materi arsip, dan bukan frame final render Blender. Wajah dan pakaian Arga pada gambar konsep ini belum dikunci; identitas final tokoh diputuskan pemilik sebelum pustaka visual dibangun.*
+
 Arga, 23 tahun, belum mendapatkan pekerjaan. Ia melihat teman-temannya sudah berjalan lebih dahulu, merasa tertinggal, belum bisa membantu keluarga, dan berusaha membangun proyek film AI sambil terus mengirim lamaran — tanpa tahu apakah semuanya akan menjadi jalan hidupnya. Cerita ini tidak memberikan kemenangan besar di akhir: Arga melewati wawancara, tetapi hasilnya belum diketahui. Ia bahkan masih takut jika kembali ditolak.
 
 > Jangan membuat penonton sekadar melihat kesedihan Arga. Buat mereka memahami kesunyian yang sedang ia jalani.
