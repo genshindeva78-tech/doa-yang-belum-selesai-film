@@ -41,8 +41,15 @@ Status 12 Des 2026: Tahap 1 bedah naskah selesai; menunggu keputusan pemilik (id
 
 | Bagian | Isi |
 | --- | --- |
-| `docs/concepts/cinematic-low-poly-intimate-drama.md` | Konsep visual: karakter semi-realistis, lingkungan sinematik, warna mengikuti emosi, enam fase cerita, kamera, audio |
+| `CONCEPT.md` | Master konsep film: gaya, prinsip adaptasi, sistem produksi, struktur naskah, keputusan menunggu pemilik |
+| `docs/CHARACTER-BIBLE.md` | Bible karakter: tokoh, identitas visual, casting suara; yang tidak disebut naskah ditandai |
+| `docs/VISUAL-GUIDE.md` | Panduan gaya visual: karakter, lingkungan, warna mengikuti emosi, enam fase, kamera, audio |
+| `docs/concepts/cinematic-low-poly-intimate-drama.md` | Konsep visual lengkap |
 | `docs/concepts/doa-yang-belum-selesai-plan.md` | Rencana cerita dan produksi mengikuti naskah 628 adegan, tabel 28 paket |
+| `skills/` | 9 skill kerja film 3D (router, setup, strategy, script, storyboard, voice, build, render, qa) |
+| `library/blender/CATALOG.md` | Katalog gerakan kamera, lokasi, props, pencahayaan, gerakan tokoh |
+| `examples/` | Contoh prompt dan shot list adegan pembuka |
+| `storyboard/prolog.md` | Storyboard prolog paket 1–3 |
 | `docs/ringkasan-produksi.md` | Bedah naskah Tahap 1: tokoh, lokasi, paket, hal ambigu, usulan demo, beban render |
 | `docs/img/` | 6 gambar referensi: kamar Arga malam hujan, Arga di jendela hujan, kamar Arga pagi, ruang wawancara, jalan depan rumah, properti laptop lamaran. Referensi karakter lain menyusul sesudah identitasnya diputuskan pemilik |
 | `THIRD_PARTY.md` | Catatan materi dan alat pihak ketiga |
@@ -52,11 +59,14 @@ Status 12 Des 2026: Tahap 1 bedah naskah selesai; menunggu keputusan pemilik (id
 
 Repo ini adalah **kerangka konsep dan produksi film**, bukan kode filmnya. Alur kerjanya:
 
-1. **Baca konsep** di `docs/concepts/` — pahami gaya Cinematic Low-Poly dan rencana ceritanya.
-2. **Baca gambar referensi** di `docs/img/` — inilah wajah dan tempat yang harus konsisten di semua adegan.
-3. **Audio dulu.** Semua dialog dan narasi direkam dari naskah, durasi tiap baris diukur, baru jumlah frame adegan dikunci dari durasi audio itu.
-4. **Contoh bergerak dulu.** Sebelum paket dikirim ke laptop, satu contoh video bergerak 30–45 detik ditonton dan disetujui pemilik. Lembar kontak berisi foto diam **tidak cukup**.
-5. **Render di laptop.** Paket dikirim sebagai ZIP (adegan + audio final + mesin mandor `ANTRI-RENDER.bat`); laptop me-render per potongan ~1 menit, memverifikasi jumlah frame, merakit MP4 paket, lalu paket-paket final digabung menjadi satu film utuh.
+1. **Baca `CONCEPT.md`** — pahami master konsep dan keputusan yang menunggu pemilik.
+2. **Baca `docs/VISUAL-GUIDE.md` dan `docs/CHARACTER-BIBLE.md`** — patuhi gaya, warna, dan identitas tokoh.
+3. **Ikuti skill di `skills/`** berurutan: `film3d-drama` (router) → `film3d-setup` → `film3d-strategy` → `film3d-script` → `film3d-storyboard` → `film3d-voice` → `film3d-build` → `film3d-render` → `film3d-qa`.
+4. **Cek katalog** di `library/blender/CATALOG.md` setiap memilih gerakan kamera, lokasi, atau props.
+5. **Baca gambar referensi** di `docs/img/` — inilah wajah dan tempat yang harus konsisten di semua adegan.
+6. **Audio dulu.** Semua dialog dan narasi direkam dari naskah, durasi tiap baris diukur, baru jumlah frame adegan dikunci dari durasi audio itu.
+7. **Contoh bergerak dulu.** Sebelum paket dikirim ke laptop, satu contoh video bergerak 30–45 detik ditonton dan disetujui pemilik. Lembar kontak berisi foto diam **tidak cukup**.
+8. **Render di laptop.** Paket dikirim sebagai ZIP (adegan + audio final + mesin mandor `ANTRI-RENDER.bat`); laptop me-render per potongan ~1 menit, memverifikasi jumlah frame, merakit MP4 paket, lalu paket-paket final digabung menjadi satu film utuh.
 
 ## Prinsip yang tidak boleh dilanggar
 
@@ -73,21 +83,43 @@ Repo ini adalah **kerangka konsep dan produksi film**, bukan kode filmnya. Alur 
 ```
 doa-yang-belum-selesai-film/
 ├── README.md
+├── CONCEPT.md
 ├── LICENSE
 ├── THIRD_PARTY.md
-└── docs/
-    ├── concepts/
-    │   ├── cinematic-low-poly-intimate-drama.md
-    │   └── doa-yang-belum-selesai-plan.md
-    ├── ringkasan-produksi.md
-    └── img/              # 6 gambar referensi karakter, lokasi, properti
+├── .gitignore
+├── docs/
+│   ├── CHARACTER-BIBLE.md
+│   ├── VISUAL-GUIDE.md
+│   ├── ringkasan-produksi.md
+│   ├── concepts/
+│   │   ├── cinematic-low-poly-intimate-drama.md
+│   │   └── doa-yang-belum-selesai-plan.md
+│   └── img/              # 6 gambar referensi karakter, lokasi, properti
+├── skills/
+│   ├── film3d-drama/SKILL.md      # router — skill mana yang dipakai
+│   ├── film3d-setup/SKILL.md
+│   ├── film3d-strategy/SKILL.md
+│   ├── film3d-script/SKILL.md
+│   ├── film3d-storyboard/SKILL.md
+│   ├── film3d-voice/SKILL.md
+│   ├── film3d-build/SKILL.md
+│   ├── film3d-render/SKILL.md
+│   └── film3d-qa/SKILL.md
+├── library/
+│   └── blender/
+│       └── CATALOG.md
+├── examples/
+│   ├── prompts.md
+│   └── scene-001-malam-hujan.md
+└── storyboard/
+    └── prolog.md
 ```
 
 File produksi filmnya — naskah 628 adegan, script Blender, audio, dan paket laptop — dikerjakan dan disimpan di luar repo ini sampai tahapnya tiba; yang masuk repo adalah konsep, rencana, referensi, dan catatan produksi.
 
 ## Roadmap
 
-- [x] Kerangka repo: konsep Cinematic Low-Poly, rencana cerita
+- [x] Kerangka repo: CONCEPT, character bible, visual guide, skill, katalog, examples, storyboard
 - [x] Naskah lengkap 628 adegan diterima (12 Des 2026)
 - [x] Bedah naskah Tahap 1: tokoh, lokasi, usulan 28 paket, hal ambigu (12 Des 2026)
 - [x] Gambar referensi awal: kamar malam hujan, Arga di jendela, kamar pagi, ruang wawancara, jalan depan rumah, laptop lamaran
