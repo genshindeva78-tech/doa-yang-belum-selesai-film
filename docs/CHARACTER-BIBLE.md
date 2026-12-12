@@ -1,6 +1,6 @@
 # CHARACTER BIBLE — Doa yang Belum Selesai
 
-Satu referensi tetap per tokoh. Yang tidak disebut naskah ditandai **TIDAK DISEBUT** — jangan dikarang, tunggu keputusan pemilik sebelum model dan suara dikunci.
+**Arga adalah satu-satunya karakter film ini** (keputusan pemilik, 12 Des 2026: kisah ini kisah pemilik sendiri). Tokoh lain tidak dibangun sebagai model karakter: anggota keluarga, Fikri, pewawancara, petugas, dan pelamar lain hadir sebagai suara, layar HP/TV, atau latar hidup tanpa identitas wajah khusus. Yang tidak disebut naskah tetap tidak dikarang.
 
 | Tokoh | Umur/peran/ciri dari naskah | Warna/identitas visual | Casting suara (usulan, pemilik memilih) |
 |---|---|---|---|

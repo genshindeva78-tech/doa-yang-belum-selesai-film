@@ -20,7 +20,7 @@ Tokoh: **Arga** (23 tahun; belum bekerja, membuat film AI, melamar staf operasio
 
 Naskahnya mengikuti teks cerita kata demi kata, urut tanpa disingkat: 628 adegan, 10.058 kata terucap. Cerita ini fiksi — tidak ada visual yang dilabeli sebagai arsip atau foto asli. Adegan doa tidak dibuat seperti film fantasi: tanpa cahaya surgawi, sosok gaib, atau visualisasi Tuhan; cukup gerakan salat, tangan terangkat, ekspresi, dan keheningan malam.
 
-Status 12 Des 2026: Tahap 1 bedah naskah selesai; menunggu keputusan pemilik (identitas anggota keluarga, suara narator, wajah/pakaian Arga, konfirmasi durasi) sebelum casting suara dan demo 1 menit.
+Status 12 Des 2026: Tahap 1 bedah naskah selesai; menunggu keputusan pemilik (suara narator, wajah/pakaian Arga, konfirmasi durasi) sebelum casting suara dan demo 1 menit.
 
 ## Format
 
@@ -51,7 +51,7 @@ Status 12 Des 2026: Tahap 1 bedah naskah selesai; menunggu keputusan pemilik (id
 | `examples/` | Contoh prompt dan shot list adegan pembuka |
 | `storyboard/prolog.md` | Storyboard prolog paket 1–3 |
 | `docs/ringkasan-produksi.md` | Bedah naskah Tahap 1: tokoh, lokasi, paket, hal ambigu, usulan demo, beban render |
-| `docs/img/` | 6 gambar referensi: kamar Arga malam hujan, Arga di jendela hujan, kamar Arga pagi, ruang wawancara, jalan depan rumah, properti laptop lamaran. Referensi karakter lain menyusul sesudah identitasnya diputuskan pemilik |
+| `docs/img/` | 10 gambar referensi: kamar Arga malam hujan, Arga di jendela hujan, kamar Arga pagi, ruang wawancara, jalan depan rumah, properti laptop lamaran. Arga satu-satunya karakter; tokoh lain suara/layar/latar |
 | `THIRD_PARTY.md` | Catatan materi dan alat pihak ketiga |
 | `LICENSE` | MIT (2026, Deva); cerita dan naskah milik Deva, tidak ikut dilisensikan |
 
@@ -94,7 +94,7 @@ doa-yang-belum-selesai-film/
 │   ├── concepts/
 │   │   ├── cinematic-low-poly-intimate-drama.md
 │   │   └── doa-yang-belum-selesai-plan.md
-│   └── img/              # 6 gambar referensi karakter, lokasi, properti
+│   └── img/              # 10 gambar referensi karakter, lokasi, properti
 ├── skills/
 │   ├── film3d-drama/SKILL.md      # router — skill mana yang dipakai
 │   ├── film3d-setup/SKILL.md
@@ -123,8 +123,8 @@ File produksi filmnya — naskah 628 adegan, script Blender, audio, dan paket la
 - [x] Naskah lengkap 628 adegan diterima (12 Des 2026)
 - [x] Bedah naskah Tahap 1: tokoh, lokasi, usulan 28 paket, hal ambigu (12 Des 2026)
 - [x] Gambar referensi awal: kamar malam hujan, Arga di jendela, kamar pagi, ruang wawancara, jalan depan rumah, laptop lamaran
-- [ ] Keputusan pemilik: identitas anggota keluarga, suara narator vs Arga, wajah/pakaian Arga, konfirmasi durasi ~80 menit
-- [ ] Referensi karakter lengkap (anggota keluarga, Fikri, pewawancara, pelamar lain)
+- [ ] Keputusan pemilik: suara narator vs Arga, wajah/pakaian Arga, konfirmasi durasi ~80 menit
+- [x] Keputusan: Arga satu-satunya karakter; tokoh lain suara/layar/latar (12 Des 2026)
 - [ ] Uji dengar dan kunci suara tiap tokoh (edge-tts ArdiNeural/GadisNeural)
 - [ ] Pustaka bersama: karakter berartikulasi, lokasi utama, contoh warna disetujui
 - [ ] Demo 1 menit dialog (usulan adegan 394–402 + contoh bergerak 1–8)

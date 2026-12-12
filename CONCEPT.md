@@ -18,4 +18,4 @@ Konsistensi nomor satu: karakter dan lokasi dibangun sekali sebagai pustaka bers
 Prolog (malam, hujan, doa) → Bab 1 pagi yang selalu sama → Bab 2 mereka yang sudah berjalan lebih dahulu → Bab 3 lamaran yang kembali dikirim → Bab 4 ketika menunggu menjadi melelahkan (telepon Fikri) → Bab 5 sesuatu yang dibangun di tengah ketidakpastian (proyek film AI) → Bab 6 sebuah panggilan yang hampir membuatnya percaya (wawancara, ending terbuka). Tabel 28 paket: `docs/concepts/doa-yang-belum-selesai-plan.md`.
 
 ## 6. Keputusan yang menunggu pemilik
-Identitas anggota keluarga; suara narator = Arga atau terpisah; wajah/pakaian Arga; konfirmasi durasi ±80 menit landscape. Rincian ambigu: `docs/ringkasan-produksi.md` §6.
+Arga satu-satunya karakter (keputusan pemilik 12 Des 2026); suara narator = Arga atau terpisah; wajah/pakaian Arga; konfirmasi durasi ±80 menit landscape. Rincian ambigu: `docs/ringkasan-produksi.md` §6.
