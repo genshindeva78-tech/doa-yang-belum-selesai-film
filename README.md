@@ -20,7 +20,7 @@ Tokoh: **Arga** (23 tahun; belum bekerja, membuat film AI, melamar staf operasio
 
 Naskahnya mengikuti teks cerita kata demi kata, urut tanpa disingkat: 628 adegan, 10.058 kata terucap. Cerita ini fiksi — tidak ada visual yang dilabeli sebagai arsip atau foto asli. Adegan doa tidak dibuat seperti film fantasi: tanpa cahaya surgawi, sosok gaib, atau visualisasi Tuhan; cukup gerakan salat, tangan terangkat, ekspresi, dan keheningan malam.
 
-Status 12 Des 2026: Tahap 1 bedah naskah selesai; menunggu keputusan pemilik (suara narator, wajah/pakaian Arga, konfirmasi durasi) sebelum casting suara dan demo 1 menit.
+Status 12 Des 2026: Tahap 1 bedah naskah selesai; menunggu keputusan pemilik (konfirmasi durasi) sebelum casting suara dan demo 1 menit.
 
 ## Format
 
@@ -123,7 +123,8 @@ File produksi filmnya — naskah 628 adegan, script Blender, audio, dan paket la
 - [x] Naskah lengkap 628 adegan diterima (12 Des 2026)
 - [x] Bedah naskah Tahap 1: tokoh, lokasi, usulan 28 paket, hal ambigu (12 Des 2026)
 - [x] Gambar referensi awal: kamar malam hujan, Arga di jendela, kamar pagi, ruang wawancara, jalan depan rumah, laptop lamaran
-- [ ] Keputusan pemilik: suara narator vs Arga, wajah/pakaian Arga, konfirmasi durasi ~80 menit
+- [x] Keputusan pemilik: narator terpisah, Arga sesuai konsep hoodie (12 Des 2026)
+- [ ] Konfirmasi durasi ~80 menit sesudah perhitungan pembagian
 - [x] Keputusan: Arga satu-satunya karakter; tokoh lain suara/layar/latar (12 Des 2026)
 - [ ] Uji dengar dan kunci suara tiap tokoh (edge-tts ArdiNeural/GadisNeural)
 - [ ] Pustaka bersama: karakter berartikulasi, lokasi utama, contoh warna disetujui
