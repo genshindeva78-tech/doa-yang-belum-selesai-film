@@ -1,20 +1,30 @@
 # Profil Suara — Doa yang Belum Selesai
 
-Suara hanya Bahasa Indonesia edge-tts: `id-ID-ArdiNeural` (laki-laki) dan `id-ID-GadisNeural` (perempuan). Profil per tokoh dibuat dengan FFmpeg pitch/tempo dari dua suara dasar itu. Contoh dikirim ke pemilik satu-satu; resep dikunci sesudah dipilih. Suara terpilih tidak dipercepat demi tabel — tabel yang menyesuaikan.
+Resep terkunci dari pemilik (12 Des 2026). Jangan mengarang nada sendiri. Suara dasar hanya edge-tts Bahasa Indonesia: `id-ID-ArdiNeural` (laki-laki) dan `id-ID-GadisNeural` (perempuan). Suara Jawa/Sunda/Melayu dilarang.
 
-| Suara | Dasar | Pitch | Tempo | Status |
+Pengolahan FFmpeg dari MP3 24 kHz:
+`asetrate=24000*<pitch>,aresample=48000,atempo=<tempo>/<pitch>`
+
+Catatan kesalahan lama: memakai `asetrate=44100*...` pada MP3 24 kHz mempercepat dan menaikkan nada semua tokoh — itu sebabnya contoh awal terdengar aneh.
+
+| Suara | Dasar | Pitch | Tempo | Lainnya |
 |---|---|---|---|---|
-| Narator (terpisah dari Arga, keputusan pemilik 12 Des 2026) | Ardi | 1.00 | 1.00 | contoh 01, menunggu persetujuan |
-| Arga (dialog + doa) | Ardi | 0.94 | 1.00 | contoh 02–03, menunggu persetujuan |
-| Fikri (suara telepon) | Ardi | 1.08 | 1.00 | contoh 04, menunggu persetujuan |
-| Anggota keluarga (suara luar frame) | Gadis | 0.90 | 1.00 | contoh 05 usulan ibu, menunggu keputusan pemilik |
-| Pewawancara (suara) | Gadis | 1.04 | 1.00 | contoh 06 usulan, menunggu keputusan pemilik |
+| Arga 23 tahun, dialog biasa | ArdiNeural | 0.94 | 0.98 | resep laki-laki dewasa disetujui pemilik |
+| Arga berdoa/monolog batin | ArdiNeural | 0.94 | 0.92 | jeda antar kalimat diperpanjang; lebih pelan dan berat, bukan lebih tinggi |
+| Narator | ArdiNeural | 1.00 | 1.00 | normal, terpisah dari Arga |
+| Ibu/keluarga perempuan dewasa | GadisNeural | 0.90 | 0.92 | bass +2 |
+| Perempuan muda | GadisNeural | 1.04 | 1.00 | |
+| Laki-laki tua | ArdiNeural | 0.88 | 0.92 | bass +3 |
+| Remaja laki-laki | ArdiNeural | 1.24 | 1.06 | hanya remaja, JANGAN untuk Arga dewasa |
+| Remaja perempuan | GadisNeural | 1.12 | 1.05 | |
 
-Urutan produksi: audio dibuat dulu, hening ujung TTS dipangkas, durasi nyata tiap baris diukur, frame mengikuti audio (detik × fps).
+Aturan: umur suara mengikuti umur tokoh. Dewasa normal/berat, remaja baru dimudakan. Suara terpilih tidak dipercepat demi tabel — tabel yang menyesuaikan. Urutan produksi: audio dulu, hening ujung TTS dipangkas, durasi nyata diukur, frame mengikuti audio.
+
+Contoh enam tokoh dibuat ulang dengan resep ini 12 Des 2026, menunggu penilaian pemilik sebelum dikunci. Fikri (sebaya Arga, suara telepon) belum ada resep terkunci; contoh memakai Ardi pitch 1.00 tempo 1.03 sebagai pembeda dewasa, menunggu keputusan pemilik.
 
 ## Resep koneksi edge-tts di mesin ini (terbukti 12 Des 2026)
 Masalah SSL/proxy sudah pernah terpecahkan; jangan ganti suara atau pindah layanan. Obatnya dua:
-1. Bundel CA egress untuk verifikasi SSL: konteks SSL diarahkan ke `/run/hatch/egress-tls/ca-bundle.pem` dan dipasang menggantikan `SSL_CTX` bawaan edge-tts, koneksi lewat proxy dari env `https_proxy`.
-2. Longgarkan satu pemeriksaan header aiohttp di venv proyek: di `aiohttp/client.py`, cek header Connection yang semula harus persis `"upgrade"` diubah menjadi mengandung `"upgrade"` — proxy egress menulis ulang header itu sehingga handshake websocket ditolak sebagai "Invalid connection header".
+1. Bundel CA egress untuk verifikasi SSL: konteks SSL diarahkan ke `/run/hatch/egress-tls/ca-bundle.pem`, dipasang menggantikan `SSL_CTX` bawaan edge-tts, koneksi lewat proxy dari env `https_proxy`.
+2. Longgarkan satu pemeriksaan header aiohttp di venv proyek: cek header Connection yang semula harus persis `"upgrade"` diubah menjadi mengandung `"upgrade"` — proxy egress menulis ulang header itu.
 
-Scriptnya: `tools/tts.py`. Uji satu baris pendek dulu sebelum membuat audio penuh. Bukti uji 12 Des 2026: satu baris Ardi keluar 21 KB, 3,48 detik; enam contoh casting sesudahnya berhasil semua.
+Scriptnya: `tools/tts.py`. Uji satu baris pendek dulu sebelum audio penuh.
