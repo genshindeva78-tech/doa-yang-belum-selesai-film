@@ -20,7 +20,7 @@ Catatan kesalahan lama: memakai `asetrate=44100*...` pada MP3 24 kHz mempercepat
 
 Aturan: umur suara mengikuti umur tokoh. Dewasa normal/berat, remaja baru dimudakan. Suara terpilih tidak dipercepat demi tabel — tabel yang menyesuaikan. Urutan produksi: audio dulu, hening ujung TTS dipangkas, durasi nyata diukur, frame mengikuti audio.
 
-Contoh enam tokoh dibuat ulang dengan resep ini 12 Des 2026, menunggu penilaian pemilik sebelum dikunci. Fikri (sebaya Arga, suara telepon) belum ada resep terkunci; contoh memakai Ardi pitch 1.00 tempo 1.03 sebagai pembeda dewasa, menunggu keputusan pemilik.
+Contoh enam tokoh dibuat ulang dengan resep ini 12 Des 2026 dan **disetujui pemilik** ("NAH GITU DONK", 12 Des 2026) — resep di atas terkunci. Fikri (sebaya Arga, suara telepon): Ardi pitch 1.00 tempo 1.03, ikut disetujui dalam contoh yang sama.
 
 ## Resep koneksi edge-tts di mesin ini (terbukti 12 Des 2026)
 Masalah SSL/proxy sudah pernah terpecahkan; jangan ganti suara atau pindah layanan. Obatnya dua:
